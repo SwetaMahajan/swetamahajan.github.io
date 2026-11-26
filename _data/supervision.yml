@@ -2,7 +2,7 @@
 #  Student supervision, grouped under subheadings (Master Thesis, Bachelor
 #  Thesis, ...). Groups appear in the order listed; put students newest first.
 #
-#    group:     the subheading
+#    group:     (optional) the subheading. Leave it out for no subheading.
 #    students:  list of students, each with
 #      date:    any text, e.g. "Mar 2026 – Present"
 #      name:    the student's name
@@ -22,8 +22,7 @@
 #       title: Thesis title
 #       with: "[Co-supervisor](https://...)"
 
-- group: Student Supervision
-  students:
+- students:
     - date: Nov 2026 – Present
       name: Ankit Khatiwada
 
